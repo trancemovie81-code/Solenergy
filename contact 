@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Zunro Energy – Solar Solutions in Nizamabad</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    .contact-bar {
+      background: #fff;
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+      font-size: 0.9rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .contact-bar a {
+      color: #2e7d32;
+      text-decoration: none;
+      margin: 0 8px;
+      font-weight: 600;
+    }
+    .contact-bar a:hover {
+      text-decoration: underline;
+    }
+    header {
+      background: #2e7d32;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;      padding: 16px 20px;
+      display: block;
+      text-align: center;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    nav a:hover, nav a.active {
+      background: #1b5e20;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1b5e20, #0d4c1a);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      margin-bottom: 30px;
+    }
+    .hero h1 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin: 30px 0;
+    }
+    .contact-card, .map-card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    .contact-item {
+      display: flex;
+      margin-bottom: 25px;
+      align-items: flex-start;
+    }
+    .contact-item span {
+      font-size: 1.8rem;      margin-right: 15px;
+      min-width: 35px;
+      color: #2e7d32;
+    }
+    .contact-item div h3 {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+      color: #1b5e20;
+    }
+    .contact-item a {
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: block;
+      margin: 4px 0;
+      transition: opacity 0.2s;
+    }
+    .contact-item a:hover {
+      opacity: 0.85;
+      text-decoration: underline;
+    }
+    .contact-item p {
+      margin-top: 5px;
+      color: #555;
+      line-height: 1.5;
+    }
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      background: #e8f5e9;
+      color: #2e7d32;
+      padding: 8px 15px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .social-links a:hover {
+      background: #2e7d32;
+      color: white;
+      transform: translateY(-2px);
+    }
+    .map-container {      width: 100%;
+      height: 380px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin: 15px 0;
+      border: 1px solid #eee;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .map-note {
+      background: #e3f2fd;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 15px;
+      font-size: 0.95rem;
+      color: #1565c0;
+    }
+    .quick-contact {
+      background: linear-gradient(135deg, #2e7d32, #1b5e20);
+      color: white;
+      text-align: center;
+      padding: 35px;
+      border-radius: 15px;
+      margin: 35px 0;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    .quick-contact h2 {
+      font-size: 1.9rem;
+      margin-bottom: 15px;
+    }
+    .quick-contact p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 25px;
+      opacity: 0.95;
+    }
+    .quick-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 15px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;      gap: 8px;
+      background: white;
+      color: #2e7d32;
+      padding: 14px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.15rem;
+      transition: all 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      border: 2px solid white;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      border-color: #128C7E;
+    }
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      color: white;
+    }
+    .office-highlight {
+      background: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+      padding: 20px;
+      border-radius: 0 10px 10px 0;
+      margin: 25px 0;
+      text-align: center;
+      font-weight: 500;
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 20px;
+    }
+    .social-icons {
+      margin: 15px 0;
+    }
+    .social-icons a {
+      color: white;
+      margin: 0 12px;
+      font-size: 1.5rem;
+      text-decoration: none;    }
+    .whatsapp-float {
+      position: fixed;
+      width: 65px;
+      height: 65px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      z-index: 1000;
+      text-decoration: none;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    @media (max-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      nav a {
+        padding: 12px 8px;
+        font-size: 0.95rem;
+      }
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+      .quick-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      .btn {
+        width: 90%;
+        justify-content: center;
+      }
+      .map-container {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Contact Bar -->
+  <div class="contact-bar">
+    📞 <a href="tel:9948607810">9948607810</a> | 
+    📞 <a href="tel:8186911000">8186911000</a> | 
+    ✉️ <a href="mailto:lakhan@zunro.com">lakhan@zunro.com</a>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="career.html">Career</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>📞 Get in Touch</h1>
+    <p>Visit our office near South India Shopping Mall or contact us directly for a free solar consultation</p>
+  </div>
+
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Contact Details Card -->
+      <div class="contact-card">
+        <h2 style="color:#2e7d32; margin-bottom:25px; text-align:center">Contact Information</h2>
+        
+        <div class="contact-item">
+          <span>📱</span>
+          <div>
+            <h3>Call Us Directly</h3>
+            <a href="tel:9948607810">✆ 9948607810</a>
+            <a href="tel:8186911000">✆ 8186911000</a>
+            <p style="margin-top:8px; color:#555">Available 8 AM - 8 PM, 7 days a week</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <span>✉️</span>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:lakhan@zunro.com">lakhan@zunro.com</a>
+            <p style="margin-top:8px; color:#555">We respond within 2 hours during business hours</p>
+          </div>
+        </div>        
+        <div class="contact-item">
+          <span>📍</span>
+          <div>
+            <h3>Office Address</h3>
+            <p style="font-weight:600; font-size:1.1rem; line-height:1.6">
+              Opposite South India Shopping Mall,<br>
+              Nizamabad, Telangana – 503001
+            </p>
+            <a href="https://www.google.com/maps/dir//South+India+Shopping+Mall,+Nizamabad,+Telangana" 
+               target="_blank" 
+               style="display:inline-block; margin-top:8px; color:#2e7d32; text-decoration:underline; font-weight:500">
+              🗺️ Get Directions on Google Maps
+            </a>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <span>💬</span>
+          <div>
+            <h3>Connect With Us</h3>
+            <div class="social-links">
+              <a href="https://facebook.com/zunroenergy" target="_blank">📘 Facebook</a>
+              <a href="https://instagram.com/zunroenergy" target="_blank">📸 Instagram</a>
+              <a href="https://youtube.com/@zunroenergy" target="_blank">▶️ YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map Card -->
+      <div class="map-card">
+        <h2 style="color:#2e7d32; margin-bottom:20px; text-align:center">Our Location</h2>
+        <div class="map-container">
+          <!-- OpenStreetMap embed (no API key required) -->
+          <iframe 
+            src="https://www.openstreetmap.org/export/embed.html?bbox=78.0822%2C18.6637%2C78.1022%2C18.6837&layer=mapnik&marker=18.6737%2C78.0922" 
+            style="border:1px solid #ccc">
+          </iframe>
+        </div>
+        <div class="map-note">
+          📍 <strong>Exact Location:</strong> Opposite South India Shopping Mall, Nizamabad<br>
+          <small>(Look for the Zunro Energy signboard near the main entrance)</small>
+        </div>
+        <div style="text-align:center; margin-top:15px">
+          <a href="https://www.google.com/maps/dir//18.6737,78.0922" 
+             target="_blank" 
+             class="btn" 
+             style="background:#e8f5e9; color:#2e7d32; padding:10px 25px; font-size:1rem; margin:0">
+            🗺️ Open in Google Maps for Navigation          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="office-highlight">
+      🌞 <strong>Walk-in Hours:</strong> Monday-Sunday, 9:00 AM - 7:00 PM | 
+      Free parking available behind the mall
+    </div>
+
+    <div class="quick-contact">
+      <h2>Need Immediate Assistance?</h2>
+      <p>Click below to call or WhatsApp our solar consultant directly</p>
+      <div class="quick-buttons">
+        <a href="tel:9948607810" class="btn">
+          <span>☎️</span> Call 9948607810
+        </a>
+        <a href="https://wa.me/919948607810" class="btn btn-whatsapp" target="_blank">
+          <span>💬</span> WhatsApp Now
+        </a>
+      </div>
+      <p style="margin-top:20px; opacity:0.9; font-size:1.05rem">
+        "Sir/Ma'am, I saw your website. I need solar for my home in [Your Area]. Can you share a quote?"
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://facebook.com/zunroenergy" target="_blank" aria-label="Facebook">📘</a>
+      <a href="https://instagram.com/zunroenergy" target="_blank" aria-label="Instagram">📸</a>
+      <a href="https://youtube.com/@zunroenergy" target="_blank" aria-label="YouTube">▶️</a>
+    </div>
+    <p>&copy; 2026 Zunro Energy. All rights reserved.</p>
+    <p>Serving Nizamabad district with certified solar solutions since day one</p>
+    <p style="margin-top:8px;font-size:0.9rem">📧 lakhan@zunro.com | 📞 9948607810 / 8186911000</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button (Pulsing Animation) -->
+  <a href="https://wa.me/919948607810" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    💬
+  </a>
+
+</body>
+</html>

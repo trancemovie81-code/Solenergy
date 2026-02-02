@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services | Zunro Energy – Solar Solutions in Nizamabad</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    .contact-bar {
+      background: #fff;
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+      font-size: 0.9rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .contact-bar a {
+      color: #2e7d32;
+      text-decoration: none;
+      margin: 0 8px;
+      font-weight: 600;
+    }
+    .contact-bar a:hover {
+      text-decoration: underline;
+    }
+    header {
+      background: #2e7d32;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;      padding: 16px 20px;
+      display: block;
+      text-align: center;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    nav a:hover, nav a.active {
+      background: #1b5e20;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1b5e20, #0d4c1a);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      margin-bottom: 40px;
+    }
+    .hero h1 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.95;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    }
+    .service-card h3 {
+      background: #2e7d32;      color: white;
+      padding: 15px 20px;
+      font-size: 1.4rem;
+    }
+    .service-card .content {
+      padding: 20px;
+    }
+    .service-card p {
+      margin-bottom: 12px;
+      color: #444;
+    }
+    .highlight-box {
+      background: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+      padding: 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 30px 0;
+      font-weight: 500;
+    }
+    .cta-section {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #2e7d32, #1b5e20);
+      color: white;
+      border-radius: 12px;
+      margin: 40px 0;
+    }
+    .cta-section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #2e7d32;
+      padding: 12px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      border: 2px solid white;
+    }
+    .btn:hover {
+      background: #e8f5e9;
+      transform: scale(1.05);
+    }
+    .btn-whatsapp {
+      background: #25D366;      color: white;
+      border-color: #128C7E;
+    }
+    .btn-whatsapp:hover {
+      background: #128C7E;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 30px;
+    }
+    .social-icons {
+      margin: 15px 0;
+    }
+    .social-icons a {
+      color: white;
+      margin: 0 12px;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    .office-address {
+      background: #2c5c2c;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 1.05rem;
+    }
+    /* WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 10px #888;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }    @media (max-width: 768px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      nav a {
+        padding: 12px 8px;
+        font-size: 0.95rem;
+      }
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+      .btn {
+        display: block;
+        margin: 10px auto;
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Contact Bar -->
+  <div class="contact-bar">
+    📞 <a href="tel:9948607810">9948607810</a> | 
+    📞 <a href="tel:8186911000">8186911000</a> | 
+    ✉️ <a href="mailto:lakhan@zunro.com">lakhan@zunro.com</a>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="career.html">Career</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>⚡ Our Solar Services</h1>
+    <p>End-to-end solar solutions for homes, farms & businesses across Nizamabad district – from design to subsidy approval</p>
+  </div>
+
+  <div class="container">
+    <div class="highlight-box">
+      ✅ MNRE Guidelines Compliant | ✅ Subsidy Assistance | ✅ 5-Year System Warranty | ✅ Free Site Survey
+    </div>
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-card">
+        <h3>☀️ On-Grid Solar Systems</h3>
+        <div class="content">
+          <p>Grid-tied systems that slash electricity bills by feeding excess power back to TSSPDCL grid.</p>
+          <p>Ideal for homes & businesses with reliable grid supply in Nizamabad city and suburbs.</p>
+          <p><strong>Capacity:</strong> 1kW to 100kW+</p>
+        </div>
+      </div>
+      
+      <!-- Service 2 -->
+      <div class="service-card">
+        <h3>🔋 Off-Grid Solar Systems</h3>
+        <div class="content">
+          <p>Complete energy independence with battery storage – perfect for farms in Medipally, Chandur Mandal & areas with frequent power cuts.</p>
+          <p>Power your borewells, lights, and appliances 24/7 without grid dependency.</p>
+        </div>
+      </div>
+      
+      <!-- Service 3 -->
+      <div class="service-card">
+        <h3>🔄 Hybrid Solar Systems</h3>
+        <div class="content">
+          <p>Smart combination of grid connection + battery backup. Use solar power during day, store excess for night, and stay powered during outages.</p>
+          <p>Best value for homes wanting zero bills + uninterrupted power.</p>
+        </div>
+      </div>
+      
+      <!-- Service 4 -->
+      <div class="service-card">
+        <h3>💰 Subsidy Assistance (PM Surya Ghar)</h3>
+        <div class="content">
+          <p>Full support for government subsidy under PM Surya Ghar Yojana:</p>
+          <p>• Up to ₹30,000 for 1kW | ₹60,000 for 2kW | ₹78,000 for 3kW</p>
+          <p>• ₹90,000 for 4kW | ₹98,000 for 5kW systems</p>
+          <p>We handle documentation, portal submission, and approval follow-up.</p>
+        </div>
+      </div>
+      
+      <!-- Service 5 -->
+      <div class="service-card">
+        <h3>🛡️ Safety Systems</h3>
+        <div class="content">
+          <p>Complete protection package:</p>
+          <p>• ACDB/DCDB installation (as per MNRE)</p>
+          <p>• Lightning Arrestor (essential for Telangana monsoons)</p>
+          <p>• Scientific earthing (pipe & plate types)</p>
+          <p>• DC isolators & fuses for fire prevention</p>        </div>
+      </div>
+      
+      <!-- Service 6 -->
+      <div class="service-card">
+        <h3>🔩 Mounting & Infrastructure</h3>
+        <div class="content">
+          <p>• MS GI mounting structures (rust-proof, 10-year warranty)</p>
+          <p>• Custom designs for tiled roofs, sheds, ground mounts</p>
+          <p>• DC/AC cable laying with UV protection</p>
+          <p>• Inverter placement optimization for cooling & safety</p>
+        </div>
+      </div>
+      
+      <!-- Service 7 -->
+      <div class="service-card">
+        <h3>🔧 Maintenance & AMC</h3>
+        <div class="content">
+          <p>Keep your system performing at peak:</p>
+          <p>• Quarterly cleaning & inspection</p>
+          <p>• Performance monitoring & report</p>
+          <p>• Priority support for faults</p>
+          <p>• Annual plans starting at ₹1,499</p>
+        </div>
+      </div>
+      
+      <!-- Service 8 -->
+      <div class="service-card">
+        <h3>📊 System Audits</h3>
+        <div class="content">
+          <p>Already have solar? We diagnose:</p>
+          <p>• Low generation issues</p>
+          <p>• Inverter faults</p>
+          <p>• Safety compliance check</p>
+          <p>• Upgrade recommendations</p>
+          <p>Get a detailed report with solutions.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="office-address">
+      📍 Visit us: Opposite South India Shopping Mall, Nizamabad, Telangana – 503001
+    </div>
+
+    <div class="cta-section">
+      <h2>Ready for Zero Electricity Bills?</h2>
+      <p>Get a free site survey & customized quotation within 24 hours</p>
+      <a href="tel:9948607810" class="btn">☎️ Call Now: 9948607810</a>
+      <a href="https://wa.me/919948607810" class="btn btn-whatsapp" target="_blank">💬 WhatsApp Quote</a>
+      <a href="contact.html" class="btn" style="background:#FFD700;color:#000">📧 Email Inquiry</a>    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-icons">
+      <a href="https://facebook.com/zunroenergy" target="_blank" aria-label="Facebook">📘</a>
+      <a href="https://instagram.com/zunroenergy" target="_blank" aria-label="Instagram">📸</a>
+      <a href="https://youtube.com/@zunroenergy" target="_blank" aria-label="YouTube">▶️</a>
+    </div>
+    <p>&copy; 2026 Zunro Energy. All rights reserved.</p>
+    <p>Serving Nizamabad, Kamareddy, Banswada & surrounding districts with certified solar solutions</p>
+    <p style="margin-top:8px;font-size:0.9rem">📧 lakhan@zunro.com | 📞 9948607810 / 8186911000</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919948607810" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat">
+    💬
+  </a>
+
+</body>
+</html>
